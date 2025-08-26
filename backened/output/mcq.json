@@ -1,0 +1,152 @@
+[
+  {
+    "question": "Artificial Intelligence is the simulation of human ______ in machines.",
+    "answer": "intelligence",
+    "options": [
+      "artificial",
+      "intelligence",
+      "simulation",
+      "ai"
+    ]
+  },
+  {
+    "question": "Artificial Intelligence is the simulation of human intelligence in ______.",
+    "answer": "machines",
+    "options": [
+      "used",
+      "artificial",
+      "natural",
+      "machines"
+    ]
+  },
+  {
+    "question": "These machines are programmed to think and ______.",
+    "answer": "learn",
+    "options": [
+      "think",
+      "simulation",
+      "learn",
+      "programmed"
+    ]
+  },
+  {
+    "question": "These machines are ______ to think and learn.",
+    "answer": "programmed",
+    "options": [
+      "computer",
+      "programmed",
+      "think",
+      "machines"
+    ]
+  },
+  {
+    "question": "These machines are programmed to ______ and learn.",
+    "answer": "think",
+    "options": [
+      "machines",
+      "natural",
+      "think",
+      "language"
+    ]
+  },
+  {
+    "question": "Artificial Intelligence is the simulation of human intelligence in machines.",
+    "answer": "artificial",
+    "options": [
+      "intelligence",
+      "robotics",
+      "artificial",
+      "programmed"
+    ]
+  },
+  {
+    "question": "Artificial Intelligence is the simulation of ______ intelligence in machines.",
+    "answer": "human",
+    "options": [
+      "learn",
+      "processing",
+      "artificial",
+      "human"
+    ]
+  },
+  {
+    "question": "Artificial Intelligence is the ______ of human intelligence in machines.",
+    "answer": "simulation",
+    "options": [
+      "machines",
+      "simulation",
+      "think",
+      "ai"
+    ]
+  },
+  {
+    "question": "AI is used in robotics, natural language processing, and computer vision.",
+    "answer": "ai",
+    "options": [
+      "used",
+      "learn",
+      "ai",
+      "language"
+    ]
+  },
+  {
+    "question": "AI is used in robotics, natural language processing, and ______ vision.",
+    "answer": "computer",
+    "options": [
+      "think",
+      "intelligence",
+      "human",
+      "computer"
+    ]
+  },
+  {
+    "question": "AI is used in robotics, natural ______ processing, and computer vision.",
+    "answer": "language",
+    "options": [
+      "language",
+      "natural",
+      "think",
+      "ai"
+    ]
+  },
+  {
+    "question": "AI is used in robotics, ______ language processing, and computer vision.",
+    "answer": "natural",
+    "options": [
+      "ai",
+      "used",
+      "natural",
+      "artificial"
+    ]
+  },
+  {
+    "question": "AI is used in robotics, natural language ______, and computer vision.",
+    "answer": "processing",
+    "options": [
+      "intelligence",
+      "learn",
+      "processing",
+      "simulation"
+    ]
+  },
+  {
+    "question": "AI is used in ______, natural language processing, and computer vision.",
+    "answer": "robotics",
+    "options": [
+      "ai",
+      "used",
+      "robotics",
+      "computer"
+    ]
+  },
+  {
+    "question": "AI is ______ in robotics, natural language processing, and computer vision.",
+    "answer": "used",
+    "options": [
+      "language",
+      "simulation",
+      "used",
+      "programmed"
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> AutoMCQ Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1> AutoMCQ Generator</h1>
+
+    <form id="uploadForm">
+      <label for="fileInput"><strong>Upload your text file</strong></label><br>
+      <input type="file" id="fileInput" name="lessonFile" accept=".txt" required />
+      <button type="submit"> Generate MCQs</button>
+    </form>
+<div id="loading" class="hidden"> Processing.. Please wait.</div>
+
+    <hr style="margin: 20px 0;">
+
+    <div id="mcqContainer"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
